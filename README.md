@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hello world, I'm TageMikkelsen8345 🌌
 
-<!--
-**TageMikkelsen8345/TageMikkelsen8345** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer · HTML & CSS
 
-Here are some ideas to get you started:
+> Hello world. Systems programmer, Scala enjoyer. Enjoys yoga and kernel hacking. Python & pandas tinkerer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off-screen
+
+- Big on tennis
+- Usually outside when the weather cooperates
+
+### Fun fact
+
+- ⚡ I learned Git before I learned HTML.
+
+### A few things about me
+
+- 🔭 Currently building a game prototype
+- 🌱 Learning Dutch and Lithuanian
+- 📍 Based in Washington, DC, USA
+
+### Things I build with
+
+- Rust & Linux, Python, Kotlin & Android, Swift & iOS, TypeScript & Node.js, Python & Django
